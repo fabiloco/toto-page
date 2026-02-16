@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaime A. Ruiz — Comunicador Social & Periodista</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      background: hsl(0 0% 6%);
+      color: hsl(40 20% 92%);
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 1.5rem;
+    }
+
+    .container {
+      max-width: 56rem;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    /* Photo */
+    .photo-wrapper { display: flex; justify-content: flex-end; }
+    .photo-inner { position: relative; }
+    .photo-glow {
+      position: absolute;
+      inset: -4px;
+      background: hsl(38 72% 56% / 0.2);
+      border-radius: 1rem;
+      filter: blur(32px);
+    }
+    .photo-inner img {
+      position: relative;
+      width: 18rem;
+      height: 24rem;
+      object-fit: cover;
+      object-position: top;
+      border-radius: 1rem;
+      box-shadow: 0 25px 50px -12px rgba(0,0,0,.5);
+    }
+
+    /* Content */
+    .content { display: flex; flex-direction: column; gap: 1.5rem; }
+    .subtitle {
+      color: hsl(38 72% 56%);
+      font-size: 0.875rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.75rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+    h1 span { color: hsl(38 72% 56%); }
+    .divider { width: 3rem; height: 1px; background: hsl(38 72% 56%); }
+    .bio {
+      color: hsl(0 0% 55%);
+      font-size: 1rem;
+      line-height: 1.7;
+      max-width: 28rem;
+    }
+
+    /* Social */
+    .social { display: flex; gap: 1rem; padding-top: 0.5rem; }
+    .social a {
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: 50%;
+      border: 1px solid hsl(0 0% 18%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: hsl(0 0% 55%);
+      text-decoration: none;
+      transition: color 0.3s, border-color 0.3s;
+    }
+    .social a:hover { color: hsl(38 72% 56%); border-color: hsl(38 72% 56%); }
+    .social svg { width: 18px; height: 18px; }
+
+    /* Animation */
+    .content {
+      animation: fadeInUp 0.8s ease-out forwards;
+      opacity: 0;
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .container { grid-template-columns: 1fr; gap: 3rem; }
+      .photo-wrapper { justify-content: center; }
+      .content { text-align: center; align-items: center; }
+      h1 { font-size: 3rem; }
+      .social { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="photo-wrapper">
+      <div class="photo-inner">
+        <div class="photo-glow"></div>
+        <img src="jaime-profile.jpg" alt="Jaime A. Ruiz" />
+      </div>
+    </div>
+
+    <div class="content">
+      <p class="subtitle">Comunicador Social &bull; Periodista</p>
+      <h1>Jaime A.<br /><span>Ruiz</span></h1>
+      <div class="divider"></div>
+      <p class="bio">
+        Apasionado por contar historias que conectan. Comunicador social y periodista
+        con visión emprendedora, construyendo una presencia auténtica en el mundo digital
+        y las redes sociales. Creo en el poder de la comunicación para transformar,
+        inspirar y generar impacto.
+      </p>
+      <div class="social">
+        <a href="#" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+        </a>
+        <a href="#" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="#" aria-label="Email">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
